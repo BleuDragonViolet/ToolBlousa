@@ -1,4 +1,4 @@
-# 🧰 ToolBlousa 0.2 — Modern Edition
+# 🧰 ToolBlousa 1.0.1 — Modern Edition
 
 **ToolBlousa** est une application Python moderne permettant de **gérer, exécuter et organiser facilement des scripts Python personnalisés** dans une interface graphique élégante et modulaire.
 Elle est pensée pour les développeurs, bidouilleurs et passionnés d’automatisation souhaitant centraliser leurs petits outils maison dans un même environnement.
